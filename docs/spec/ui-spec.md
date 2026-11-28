@@ -13,7 +13,7 @@
 | -------------------------- | ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- |
 | セクション見出し           | `Event` / `Members` / `Options`                                                      | 主要な領域見出しはこの 3 つ                                                         |
 | テーマ切替                 | `Light` / `Dark` / `System`                                                          | アイコンのみで表示する場合も支援技術向けに左記の名前を持たせる                      |
-| Event 設定項目             | `Event name` / `Description` / `Duration` (`30 min`, `1 h`) / `Dates`                |                                                                                     |
+| Event 設定項目             | `Event name` / `Description` / `Duration` (`30 min`, `1 hr`) / `Dates`               | `Duration` の表記は `Intl.DurationFormat` (`en`、`style: "short"`) の出力に合わせる |
 | カレンダー操作             | `Previous month` / `Next month`、月名 (例: `November 2026`)、曜日 (`Su`〜`Sa`)       | 常時表示の月カレンダー                                                              |
 | Member 項目                | `Name` / `Time zone` / `Availability`                                                | 可視ラベル。`included` と `avatar` は視覚ラベルを出さず支援技術用の名前のみ持たせる |
 | Member 操作・入力エラー    | `Add member` / `Delete <Member name>` / `Name is required`                           | エラーは色だけでなく文字でも示す                                                    |
