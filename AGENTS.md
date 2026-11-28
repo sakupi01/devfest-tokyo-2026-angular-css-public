@@ -30,6 +30,7 @@
 - ボタン、フォーム部品、ポップオーバー、開閉要素はネイティブ HTML 要素と宣言的属性を優先し、`<div>` と JS で標準ウィジェットや位置計算を自作しない。すべてのフォーム部品に `<label>` (見せない項目名は `.visually-hidden`) を付け、キーボードだけで全操作が完結するようにする。
 - スタイルは `@layer base, global, layout, components, utilities, theme` の中で管理する (コンポーネントの `.css` も `@layer components { }` 内に書く)。生の値や `--p-*` を直接参照せず、Semantic token (`var(--s-*)`) と論理プロパティを使う。Baseline newly available の外の機能はフォールバックを先に書き、`@supports` で包む。
 - UI を変更したら `pnpm check` と `pnpm test:e2e` を通し、`chrome-devtools` MCP で Light / Dark の表示・アクセシビリティツリー・コンソールエラー 0 件・Core Web Vitals を確認する。ページは `new_page` で足さず、ブラウザが最初から開いているページを `navigate_page` で使う (最後のページは `close_page` で閉じられず、`about:blank` のタブが残るため)。確認を終えたら、そのページを `about:blank` へ移し、起動した dev server を止める (ステップの終わりの確認は、次の「ステップの終わり」に従う)。
+- 開閉・出現・退出・遷移など動きのある UI は、`chrome-devtools` MCP の `evaluate_script` で操作を起こし、`requestAnimationFrame` ごとに対象の位置 (`getBoundingClientRect()`)・不透明度・表示状態・内容を配列に積んで返させ、開き始めから閉じ終わるまでの全フレームで値が途切れずに変わることを確かめる (`screencast_start` の `.mp4` はフレームを読めないので判定に使わない)。止まった状態の値やスクリーンショットだけで「動く」と判定しない。
 
 ## ステップの終わり
 
