@@ -29,7 +29,7 @@
 - ScheduleOption の詳細の開閉を、`::details-content` と `interpolate-size` でアニメーションさせている。
 - PRD の受け入れ条件を、`ng serve` の画面を Chrome DevTools MCP で操作して一つずつ確かめ、すべて満たしている。
 - Chrome DevTools MCP のスクリーンショットで、画面全体の見た目が崩れていないことを確かめてある。
-- `pnpm dlx modern-web-guidance@latest legacy-scan src --json` の `totalFindings` が 0 である。検出があれば、そのガイドを `retrieve` で読んで直してある。直さない検出は、誤検知と判断した理由を報告してある。
+- `pnpm dlx modern-web-guidance@1.0.2 legacy-scan src --json` の `totalFindings` が 0 である。検出があれば、そのガイドを `retrieve` で読んで直してある。直さない検出は、誤検知と判断した理由を報告してある。
 
 ## 最終確認
 

@@ -4,7 +4,8 @@
 # 使い方: narrate-bash.sh pre|post
 input=$(cat)
 here=$(cd "$(dirname "$0")" && pwd)
-base="${TMPDIR:-/tmp}/narrate-bash"
+# 控えは、ほかの利用者が書き込めないプロジェクトの中 (git 管理外) に置く。
+base="${CLAUDE_PROJECT_DIR:?}/.claude/narration/bash"
 snap="$base/$(printf '%s' "$input" | jq -r '.tool_use_id')"
 # worktree の中で動くサブエージェントの書き換えも拾うため、コマンドを実行する作業ツリーを見る。
 # コマンドの中の cd で post の cwd が変わるので、pre で決めた作業ツリーを使う。

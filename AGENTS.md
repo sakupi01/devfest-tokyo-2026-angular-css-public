@@ -24,7 +24,7 @@
 ## Web UI
 
 - 画面の構成と表記は `docs/spec/ui-spec.md`、デザイントークンとレイヤの設計は `docs/design/design-system.md` を確認する。
-- UI や CSS を書く前に、`modern-web-guidance` プラグイン (`pnpm dlx modern-web-guidance@latest search/retrieve`) で最新の Web 標準パターンとフォールバックを検索する。使えるかどうかは、ガイドの Fallback strategies にある Baseline の状態と対応バージョンで判断する。
+- UI や CSS を書く前に、`modern-web-guidance` プラグイン (`pnpm dlx modern-web-guidance@1.0.2 search/retrieve`) で最新の Web 標準パターンとフォールバックを検索する。使えるかどうかは、ガイドの Fallback strategies にある Baseline の状態と対応バージョンで判断する。
 - `mdn` MCP (`get-compat`) は、ガイドが扱っていない機能と、Baseline では分からない細かい対応を確かめるときに使う。細かい対応とは、機能の一部や property の値ごとの対応、部分対応、フラグや接頭辞の付いた対応を指す。
 - 必要に応じて、`google-developer-knowledge` MCP (`retrieving-developer-knowledge` スキル) で `web.dev` / `developer.chrome.com` の解説を確認する。
 - ボタン、フォーム部品、ポップオーバー、開閉要素はネイティブ HTML 要素と宣言的属性を優先し、`<div>` と JS で標準ウィジェットや位置計算を自作しない。すべてのフォーム部品に `<label>` (見せない項目名は `.visually-hidden`) を付け、キーボードだけで全操作が完結するようにする。

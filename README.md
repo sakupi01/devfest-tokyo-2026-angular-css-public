@@ -65,7 +65,8 @@ docs/step-1/plan.md を実装して
 | ハーネス     | `docs/harness/`、`docs/angular/`、`docs/design/`                                 | 設定の構成、Angular の書き方、デザイントークンとレイヤの設計                      |
 | デモの題材   | `docs/prd.md`、`docs/spec/ui-spec.md`                                            | 予定調整アプリの要件と画面の仕様                                                  |
 | デモの題材   | `docs/step-1/` から `docs/step-4/` の `plan.md`                                  | ステップごとの目標、使う技術、完了の条件                                          |
-| デモの題材   | `docs/css-ui/features.md`、`docs/feature-catalog.md`                             | アプリで使う CSS と UI の機能の一覧                                               |
+| デモの題材   | `docs/css-ui/features.md`                                                        | アプリで使う CSS と UI の機能の一覧                                               |
+| デモの題材   | `docs/feature-catalog.md`                                                        | 登壇前の 2 回の試行で使われた技術要素の記録。指しているファイルは含まれていない   |
 | デモの題材   | `docs/meeting/2026-10-05/`                                                       | 題材を決めた打ち合わせの記録と画面案                                              |
 | デモの進行用 | `AGENTS.md` の「ステップの終わり」                                               | ステップごとにスクリーンショットを保存し、報告して止まる手順                      |
 | デモの進行用 | `.claude/settings.demo.json`、`.claude/hooks/`、`.claude/skills/demo-narration/` | 編集のたびに、その意図と使った技術を画面に出す実況                                |
