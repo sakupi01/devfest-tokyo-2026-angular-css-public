@@ -1,0 +1,20 @@
+Container Queries	@container|container-?[Tt]ype|container-?[Nn]ame|(^|[^-a-zA-Z])container:|[0-9.]cq(i|w|h|b|min|max)
+corner-shape: squircle	corner-[a-z-]*shape|corner[A-Za-z]*Shape|squircle|superellipse
+Signal Forms のフォーム	@angular/forms/signals|formField|FormField|(^|[^A-Za-z])form(<[^>]*>)?\(|Form(Value|Checkbox)Control|FormRoot
+@Service() のサービス	@Service
+Temporal API	Temporal
+field-sizing: content	field-?[Ss]izing
+メディアクエリの範囲構文	@media[^{]*[<>]|matchMedia|\( *(width|height|inline-size|block-size) *[<>]|[<>]=? *(width|height|inline-size|block-size)
+カスタマイズ可能な select	base-select|::picker|selectedcontent|::checkmark|<select
+Signal Forms の検証	validate|required\(|invalid\(|errors\(|errorSummary|schema\(|minLength|maxLength|pattern\(
+Angular Aria の Grid	@angular/aria|ngGrid|(^|[^A-Za-z])Grid(Row|Cell)?([^A-Za-z]|$)
+color-mix()	color-mix|colorMix
+text-box	text-box|textBox
+Popover API	popover|Popover
+Anchor Positioning	anchor-?[Nn]ame|position-?[Aa]nchor|position-?[Aa]rea|position-?[Tt]ry|position-?[Vv]isibility|anchor\(|anchor-?[Ss]ize|anchor-?[Ss]cope
+開閉の遷移 (@starting-style、allow-discrete、overlay)	@starting-style|allow-discrete|transition-?[Bb]ehavior|overlay
+View Transitions	[Vv]iew-?[Tt]ransition
+sibling-index()	sibling-(index|count)
+Intl.DurationFormat	DurationFormat
+排他的な <details name>	<details
+::details-content と interpolate-size	details-content|interpolate-?[Ss]ize|calc-size
